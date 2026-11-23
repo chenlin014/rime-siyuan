@@ -4,7 +4,7 @@ recipe:
   Rx: plum/full
   args:
   description: >-
-    思源
+    思源形義輸入法
 install_files: >-
   siyuan.schema.yaml
   siyuan-ft.dict.yaml

@@ -30,7 +30,7 @@ switches:
 
 engine:
     processors:
-        - lua_processor@*common.commit_n_return
+        - lua_processor@*common.uneaten_return
         - lua_processor@*xinzheng*proc
         - selector
         - ascii_composer

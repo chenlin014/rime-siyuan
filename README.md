@@ -224,6 +224,7 @@
 		<td>疒〔病〕</td>
 		<td>雈〔舊旧〕</td>
 		<td>疊〔品〕</td>
+		<td>没〔沒没〕</td>
 	</tr>
 </table>
 
@@ -452,7 +453,7 @@
 		<td>声<br>（哥）</td><td>大<br>（她）</td><td>工<br>（怎）</td><td>京<br>（就）</td><td>隹<br>（集）</td>
 	</tr>
 	<tr align="center">
-		<td>十<br>（紧）</td><td>火<br>（的）</td><td>水<br>（没）</td><td>口<br>（说）</td><td>食<br>（斯）</td>
+		<td>十<br>（紧）</td><td>火<br>（的）</td><td>水<br>（头）</td><td>口<br>（说）</td><td>食<br>（斯）</td>
 		<td>心<br>（那）</td><td>人<br>（他）</td><td>手<br>（看）</td><td>止<br>（这）</td><td>牛<br>（美）</td>
 	</tr>
 	<tr align="center">

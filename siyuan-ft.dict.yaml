@@ -3,7 +3,7 @@
 
 ---
 name: siyuan-ft
-version: "2026-11-29"
+version: "2026-11-30"
 sort: by_weight
 use_preset_vocabulary: true
 columns:
@@ -3596,7 +3596,7 @@ encoder:
 噎	ffclqkgl
 飼	gjfv	gjfvvv
 狹	;lufjd
-凰	grc,	grc,,,
+凰	pac,	pac,,,
 溺	dkpv	dkpvvv
 寰	ofwi	ofwiii
 璞	ckisuf
@@ -5911,7 +5911,7 @@ encoder:
 糲	rfvl/c
 憷	hfrhlo
 煋	sjsfes
-燚	aasj	aasjjj
+燚	sjsjsjsj
 窣	ovwn	ovwnnn
 窸	ov;whf
 褡	wkefgk
@@ -6512,7 +6512,7 @@ encoder:
 箛	ejmfr/
 鋏	cjufjd
 鐓	cjook;
-凪	grlf	grlfff
+凪	palf	palfff
 颶	paim	paimmm
 糀	rfefj;
 淰	dkguhf
@@ -8301,7 +8301,7 @@ encoder:
 崥	vk,b	vk,bbb
 歃	gqfs	gqfsss
 鍈	cjefuw
-凧	grwl	grwlll
+凧	pawl	pawlll
 颭	paxv	paxvvv
 膰	df;wvf
 鰺	/kqhawjfz;
@@ -8528,7 +8528,7 @@ encoder:
 窊	ovr/	ovr///
 臩	x.x.ufzk
 焄	ktffsj
-茻	aaed	aaeddd
+茻	edededed
 摂	kkh;zv
 枻	rjau	rjauuu
 晅	sfadsf
@@ -10830,7 +10830,7 @@ encoder:
 絋	wfojqh
 葟	efc,	efc,,,
 釱	cjuf	cjufff
-凩	grrj	grrjjj
+凩	parj	parjjj
 諓	fj,r	fj,rrr
 豏	glki	glkiii
 瓀	ckd;hv
@@ -14857,7 +14857,7 @@ encoder:
 䥽	cjl;	cjl;;;
 飐	paxv	paxvvv
 飔	pahg	pahggg
-凤	grkf	grkfff
+凤	pakf	pakfff
 飗	pacavf
 飏	pase	paseee
 腼	dfh,	dfh,,,
@@ -22634,7 +22634,7 @@ encoder:
 𱢒	sfwu	sfwuuu
 𮥶	ph	phhh
 𢽠	..vw	..vwww
-𠘨	gr	grrr
+𠘨	pa	paaa
 龷	am	ammm
 眔	aadj	aadjjj
 氺	dj	djjj
@@ -24531,7 +24531,7 @@ encoder:
 瑕	ckh=	ckkhhh
 蔽	ew.=	efw...
 飼	gfv=	gjfvvv
-凰	gc,=	grc,,,
+凰	pc=	pac,,,
 溺	dpv=	dkpvvv
 寰	owi=	ofwiii
 囤	qe=	qjeccc
@@ -25695,7 +25695,6 @@ encoder:
 狎	;,t=	;l,ttt
 麾	eh/=	e;h///
 羝	;jm=	;jm///
-燚	asj=	aasjjj
 窣	own=	ovwnnn
 闍	osk=	odskkk
 絵	wfg=	wfgiii
@@ -25974,7 +25973,7 @@ encoder:
 栢	rsw=	rjswww
 酡	g/e=	ge/eee
 杷	rj/=	rj/sss
-凪	glf=	grlfff
+凪	pl=	palfff
 颶	pim=	paimmm
 湴	due=	dkueee
 柁	r/e=	rj/eee
@@ -26731,7 +26730,7 @@ encoder:
 敊	ek;=	e/k;;;
 羉	aw=	aawrrr
 歃	gqf=	gqfsss
-凧	gwl=	grwlll
+凧	pwl=	pawlll
 颭	pxv=	paxvvv
 娷	uev=	ujevvv
 晛	shu=	sfhuuu
@@ -26823,7 +26822,6 @@ encoder:
 洨	dui=	dkuiii
 寃	o;h=	of;hhh
 窊	or/=	ovr///
-茻	aed=	aaeddd
 枻	rau=	rjauuu
 侁	jlx=	jflxxx
 銍	c,l=	cj,lll
@@ -27588,7 +27586,7 @@ encoder:
 磝	v.l=	vo.lll
 蠰	/wu=	/fwuuu
 岉	vcs=	vkcsss
-帠	gaw=	gawlll
+帠	gwl=	gawlll
 羢	;j,=	;j,zzz
 洍	dx.=	dkx...
 禂	xve=	xjveee
@@ -27721,7 +27719,7 @@ encoder:
 鵖	gmp=	gmpfff
 縓	wdm=	wfdmmm
 釱	cuf=	cjufff
-凩	grj=	grrjjj
+凩	par=	parjjj
 諓	f,r=	fj,rrr
 豏	gki=	glkiii
 雗	.pj=	.upjjj
@@ -28321,7 +28319,7 @@ encoder:
 殻	ykg=	yekggg
 搆	ka=	kkavvv
 挌	kle=	kkleee
-棊	gdr=	gdrjjj
+棊	grj=	gdrjjj
 餔	gjv=	gjvvvv
 餗	grk=	gjrkkk
 备	lvf=	ldvfff
@@ -28398,7 +28396,7 @@ encoder:
 垩	qmv=	qmvjjj
 残	h,r=	hc,rrr
 殁	hck=	hckggg
-灭	afs=	afsjjj
+灭	asj=	afsjjj
 虿	jt/=	jt/fff
 迈	ljt=	ljjttt
 坛	vd/=	vjd///
@@ -28605,7 +28603,7 @@ encoder:
 贸	ca/=	ca/jjj
 鸵	p/e=	pf/eee
 刍	jkb=	jakbbb
-鴃	pc=	pfc;;;
+鴃	pc;=	pfc;;;
 务	lij=	ldijjj
 匀	mdl=	mjdlll
 鱾	/ma=	/kmaaa
@@ -28836,6 +28834,7 @@ encoder:
 馃	gr;=	gjr;;;
 馉	ghw=	gjhwww
 饩	gdw=	gjdwww
+餭	gc,=	gjc,,,
 饺	gui=	gjuiii
 饹	gle=	gjleee
 饳	gjl=	gjlvvv
@@ -28850,6 +28849,7 @@ encoder:
 䥽	cl;=	cjl;;;
 飐	pax=	paxvvv
 飔	pah=	pahggg
+凤	pkf=	pakfff
 飏	pas=	paseee
 颾	p/w=	pa/www
 狯	;lg=	;lgiii
@@ -29072,7 +29072,7 @@ encoder:
 釯	cxl=	cjxlll
 㖡	fdg=	ffdggg
 鮋	/,g=	/k,ggg
-鴼	pl=	pfleee
+鴼	ple=	pfleee
 汿	dqr=	dkqrrr
 𦎍	;jf=	;jfjjj
 𠻋	f,.=	ff,...
@@ -32507,6 +32507,7 @@ encoder:
 糲	rv/	rfvl/c
 憷	hfl	hfrhlo
 煋	sse	sjsfes
+燚	sjs	sjsjsjsj
 窸	o;h	ov;whf
 褡	weg	wkefgk
 閞	oqk	odqhkd
@@ -32765,7 +32766,7 @@ encoder:
 暁	sej	sfedjx
 錡	cju	cjufyk
 鏹	c,q	cj,jqh/f
-烜	sjs	sjadsf
+烜	sad	sjadsf
 湁	dgk	dkkkgk
 甓	jxi	jlffxkip
 紾	wjz	wfjfz;
@@ -33720,8 +33721,8 @@ encoder:
 頞	ofu	ofujhk
 臩	xxu	x.x.ufzk
 焄	kfs	ktffsj
+茻	eee	edededed
 摂	khz	kkh;zv
-晅	sad	sfadsf
 艴	,j/	,uja/s
 髫	mcf	mlz;cfff
 蓰	e.f	ef.flflf

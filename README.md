@@ -66,7 +66,7 @@
 	<tr>
 		<td>鳥鸟</td>
 		<td>烏乌</td>
-		<td>風风</td>
+		<td>風风𠘨</td>
 		<td>飛飞</td>
 		<td>雚𮥶</td>
 		<td>金钅</td>
@@ -221,6 +221,8 @@
 		<td>辵〔進进〕</td>
 		<td>没〔沒没〕</td>
 		<td>冫〔冰〕</td>
+    </tr>
+    <tr>
 		<td>𢼸〔微〕</td>
 		<td>疒〔病〕</td>
 		<td>雈〔舊旧〕</td>
@@ -319,6 +321,7 @@
 	<td>喬</td><td>丿大高</td><td></td>
 	<td>乔</td><td>丿大〢</td><td></td>
 	<td>虱</td><td>飛虫</td><td></td>
+	<td>𥝢</td><td>禾丿刀</td><td></td>
   </tr>
 </table>
 
@@ -357,6 +360,9 @@
         <td>森淼等</td><td>＊疊</td>
 		<td></td>
         <td>橐蟗等</td><td>囊＊</td>
+    </tr>
+    <tr>
+		<td>鳳夙等</td><td>凡＊</td>
     </tr>
 </table>
 

@@ -3,7 +3,7 @@
 
 ---
 name: siyuan-wb
-version: "2026-11-29"
+version: "2026-11-30"
 sort: by_weight
 use_preset_vocabulary: false
 vocabulary: essay-sy
@@ -3597,7 +3597,7 @@ encoder:
 噎	eefnzidn
 飼	daec	daeccc
 狹	tnuxae
-凰	dlfy	dlfyyy
+凰	jsfy	jsfyyy
 溺	oijc	oijccc
 寰	pevg	pevggg
 璞	figrio
@@ -5912,7 +5912,7 @@ encoder:
 糲	lecnqf
 憷	helhnp
 煋	rarekr
-燚	ssra	ssraaa
+燚	rararara
 窣	pcv.	pcv...
 窸	pctvhe
 褡	vikedi
@@ -6513,7 +6513,7 @@ encoder:
 箛	kamelq
 鋏	fauxae
 鐓	fappit
-凪	dlne	dlneee
+凪	jsne	jsneee
 颶	jsgm	jsgmmm
 糀	lekeat
 淰	oiduhe
@@ -8302,7 +8302,7 @@ encoder:
 崥	ciy,	ciy,,,
 歃	dzer	dzerrr
 鍈	fakeuv
-凧	dlvn	dlvnnn
+凧	jsvn	jsvnnn
 颭	jswc	jswccc
 膰	hotvce
 鰺	qizhsvaext
@@ -8529,7 +8529,7 @@ encoder:
 窊	pclq	pclqqq
 臩	wbwbues?
 焄	i'eera
-茻	ssko	sskooo
+茻	kokokoko
 摂	iihtxc
 枻	lasu	lasuuu
 晅	resoor
@@ -10831,7 +10831,7 @@ encoder:
 絋	vepazh
 葟	kefy	kefyyy
 釱	faue	faueee
-凩	dlla	dllaaa
+凩	jsla	jslaaa
 諓	eayl	eaylll
 豏	dnig	dniggg
 瓀	fiothc
@@ -14858,7 +14858,7 @@ encoder:
 䥽	fant	fanttt
 飐	jswc	jswccc
 飔	jshd	jshddd
-凤	dlie	dlieee
+凤	jsie	jsieee
 飗	jsfsce
 飏	jsrk	jsrkkk
 腼	hohy	hohyyy
@@ -22635,7 +22635,7 @@ encoder:
 𱢒	revu	revuuu
 𮥶	jh	jhhh
 𢽠	bbcv	bbcvvv
-𠘨	dl	dlll
+𠘨	js	jsss
 龷	sm	smmm
 眔	haoa	haoaaa
 氺	oa	oaaa
@@ -24532,7 +24532,7 @@ encoder:
 瑕	fih=	fiihhh
 蔽	kvb=	kevbbb
 飼	dec=	daeccc
-凰	dfy=	dlfyyy
+凰	jf=	jsfyyy
 溺	ojc=	oijccc
 寰	pvg=	pevggg
 囤	zk=	zakfff
@@ -25702,7 +25702,6 @@ encoder:
 狎	ty'=	tny'''
 麾	khq=	kthqqq
 羝	tam=	tamqqq
-燚	sr=	ssraaa
 窣	pv.=	pcv...
 闍	pri=	poriii
 絵	ved=	vedggg
@@ -25982,7 +25981,7 @@ encoder:
 栢	lrv=	larvvv
 酡	dqk=	dkqkkk
 杷	laq=	laqrrr
-凪	dne=	dlneee
+凪	jn=	jsneee
 颶	jgm=	jsgmmm
 湴	ouk=	oiukkk
 柁	lqk=	laqkkk
@@ -26742,7 +26741,7 @@ encoder:
 敊	kit=	kqittt
 羉	sv=	ssvlll
 歃	dze=	dzerrr
-凧	dvn=	dlvnnn
+凧	jvn=	jsvnnn
 颭	jwc=	jswccc
 娷	ukc=	uakccc
 晛	rhu=	rehuuu
@@ -26833,7 +26832,6 @@ encoder:
 洨	oug=	oiuggg
 寃	pth=	pethhh
 窊	plq=	pclqqq
-茻	sk=	sskooo
 枻	lsu=	lasuuu
 侁	anw=	aenwww
 銍	fyn=	faynnn
@@ -27592,7 +27590,7 @@ encoder:
 磝	cbn=	cpbnnn
 蠰	qvu=	qevuuu
 岉	cfr=	cifrrr
-帠	dsv=	dsvnnn
+帠	dvn=	dsvnnn
 羢	tay=	tayxxx
 洍	owb=	oiwbbb
 禂	wck=	wackkk
@@ -27725,7 +27723,7 @@ encoder:
 鵖	dmj=	dmjeee
 縓	vom=	veommm
 釱	fue=	faueee
-凩	dla=	dllaaa
+凩	jsl=	jslaaa
 諓	eyl=	eaylll
 豏	dig=	dniggg
 雗	bja=	bujaaa
@@ -28196,7 +28194,7 @@ encoder:
 壾	?g=	?ogccc
 臙	hjz=	hojzzz
 藚	kqq=	keqqqq
-亘	sre=	soreee
+亘	sr=	soreee
 甪	xco=	xacooo
 姪	uyn=	uaynnn
 踫	nuk=	nnukkk
@@ -28319,7 +28317,7 @@ encoder:
 殻	?id=	?kiddd
 搆	isc=	iisccc
 挌	ink=	iinkkk
-棊	dol=	dolaaa
+棊	dla=	dolaaa
 餔	dac=	dacccc
 餗	dli=	daliii
 备	nce=	noceee
@@ -28604,7 +28602,7 @@ encoder:
 贸	fsq=	fsqaaa
 鸵	jqk=	jeqkkk
 刍	ai,=	asi,,,
-鴃	jf=	jefttt
+鴃	jft=	jefttt
 务	nga=	nogaaa
 匀	ion=	ivonnn
 鱾	qms=	qimsss
@@ -28835,6 +28833,7 @@ encoder:
 馃	dlt=	dalttt
 馉	dhv=	dahvvv
 饩	dov=	daovvv
+餭	dfy=	dafyyy
 饺	dug=	dauggg
 饹	dnk=	dankkk
 饳	dan=	danccc
@@ -28849,6 +28848,7 @@ encoder:
 䥽	fnt=	fanttt
 飐	jsw=	jswccc
 飔	jsh=	jshddd
+凤	jie=	jsieee
 飏	jsr=	jsrkkk
 颾	jqv=	jsqvvv
 狯	tnd=	tndggg
@@ -29070,7 +29070,7 @@ encoder:
 釯	fwn=	fawnnn
 㖡	eod=	eeoddd
 鮋	qyd=	qiyddd
-鴼	jn=	jenkkk
+鴼	jnk=	jenkkk
 汿	ozl=	oizlll
 𦎍	tae=	taeaaa
 𠻋	eyb=	eeybbb
@@ -32516,6 +32516,7 @@ encoder:
 糲	lcq	lecnqf
 憷	hen	helhnp
 煋	rrk	rarekr
+燚	rar	rararara
 窸	pct	pctvhe
 褡	vkd	vikedi
 閞	pzi	pozhio
@@ -33594,7 +33595,7 @@ encoder:
 僗	arr	aeraraziga
 頠	ach	ascnaihi
 焔	rds	raasds
-熀	rar	rarert
+熀	rre	rarert
 袽	vue	viuaee
 鄩	igc	i,geeeincs
 嫪	uja	uajlaext
@@ -33747,6 +33748,7 @@ encoder:
 頞	peu	peuahi
 臩	wwu	wbwbues?
 焄	ier	i'eera
+茻	kkk	kokokoko
 摂	ihx	iihtxc
 晅	reo	resoor
 艴	yaa	yuasai
@@ -34875,7 +34877,6 @@ encoder:
 雟	kjp	kojapfee
 簶	kwa	kawawd
 糎	lcn	lecncr
-謍	rre	raraziea
 穾	pxu	pcxaue
 褼	vda	vidrioai
 鄍	zrc	zireieircs

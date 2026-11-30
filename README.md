@@ -219,12 +219,12 @@
 	<tr>
 		<td>儿〔兒〕</td>
 		<td>辵〔進进〕</td>
+		<td>没〔沒没〕</td>
 		<td>冫〔冰〕</td>
 		<td>𢼸〔微〕</td>
 		<td>疒〔病〕</td>
 		<td>雈〔舊旧〕</td>
 		<td>疊〔品〕</td>
-		<td>没〔沒没〕</td>
 	</tr>
 </table>
 
@@ -317,6 +317,7 @@
   </tr>
   <tr>
 	<td>喬</td><td>丿大高</td><td></td>
+	<td>乔</td><td>丿大〢</td><td></td>
 	<td>虱</td><td>飛虫</td><td></td>
   </tr>
 </table>

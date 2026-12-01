@@ -221,7 +221,7 @@ encoder:
 怕	herr	herrrr
 女	ua	uaaa
 講	easc	easccc
-殺	xnlwid
+殺	xnlaid
 組	vewm	vewmmm
 錯	faoc	faoccc
 些	neaaso
@@ -2910,7 +2910,7 @@ encoder:
 巖	cieeeecnij
 瞬	haiszinz
 邑	cs	csss
-〇	ee	eeee
+〇	ex	exxx
 鉻	fank	fankkk
 榕	lapcxg
 庸	pai'co
@@ -5267,7 +5267,7 @@ encoder:
 嵋	cihm	cihmmm
 佤	aegj	aegjjj
 鼾	hpyh	hpyhhh
-鎩	faxnlwid
+鎩	faxnlaid
 凊	onks	onksss
 猷	dftn	dftnnn
 閎	poirzh
@@ -8207,7 +8207,7 @@ encoder:
 毦	hthq	hthqqq
 擗	iianeewi
 蔕	kevh	kevhhh
-蔱	kexnlwid
+蔱	kexnlaid
 棫	layr	layrrr
 轤	battcedt
 柎	laaein
@@ -8390,7 +8390,7 @@ encoder:
 誾	poea	poeaaa
 蝥	ysitqe
 貮	yeqa	yeqaaa
-摋	iixnlwid
+摋	iixnlaid
 葍	kewu	kewuuu
 遖	na?s	na?sss
 靬	gwyh	gwyhhh
@@ -8839,7 +8839,7 @@ encoder:
 曊	reyuqa
 倛	aedo	aedooo
 腜	hoeola
-脎	hoxnlw
+脎	hoxnla
 雘	cfjuie
 惵	hesula
 愐	hehy	hehyyy
@@ -9145,7 +9145,7 @@ encoder:
 梠	laes	laesss
 橚	laok	laokkk
 犪	texihinemrno
-閷	xnlwpoae
+閷	xnlapoae
 鐕	faewewre
 鐋	faoirk
 夘	ooai	ooaiii
@@ -12479,7 +12479,7 @@ encoder:
 录	wd	wddd
 献	?stn	?stnnn
 园	zaav	zaavvv
-杀	xnlw	xnlwww
+杀	xnla	xnlaaa
 卬	aj	ajjj
 寻	i,in	i,innn
 邓	iecs	iecsss
@@ -13362,8 +13362,8 @@ encoder:
 馍	dakv	dakvvv
 馓	dald	dalddd
 饽	dasazime
-弑	xnlwytge
-刹	xnlwfe
+弑	xnlaytge
+刹	xnlafe
 饶	dacu	dacuuu
 饯	dayl	daylll
 彻	befofe
@@ -13499,7 +13499,7 @@ encoder:
 镌	fajamy
 铨	fafg	fafggg
 𬬱	fagn	fagnnn
-铩	faxnlw
+铩	faxnla
 锉	faaoca
 钤	fadu	faduuu
 铃	faeu	faeuuu
@@ -15672,7 +15672,7 @@ encoder:
 𦟎	iwho	iwhooo
 𫁷	kaieie
 𠹯	eectamca
-𪄅	xnlwidje
+𪄅	xnlaidje
 𤬸	gjkr	gjkrrr
 𬤻	timy	timyyy
 𫃹	venaw'
@@ -15726,7 +15726,7 @@ encoder:
 𦄌	vecmut
 𧃌	kennoaeb
 𠺮	eereip
-𦝹	hopoxnlw
+𦝹	hopoxnla
 𫁜	pctncpasas
 𣴜	oiiikp
 𨆣	nnqf	nnqfff
@@ -16980,7 +16980,7 @@ encoder:
 𩸱	qifa	qifaaa
 𨼋	ctttcg
 𬂆	pxoeku
-𠺽	eexnlwid
+𠺽	eexnlaid
 𬃈	laxrit
 𠱋	eeyd	eeyddd
 𢹧	iidkwt
@@ -18767,7 +18767,7 @@ encoder:
 𪖭	hpqy	hpqyyy
 𧃶	ketnkevtti
 𢴘	iitnks
-𪲽	xnlwiign
+𪲽	xnlaiign
 𨅐	usnn	usnnnn
 𣳮	oies	oiesss
 𥴙	kalabx
@@ -20583,7 +20583,7 @@ encoder:
 𥈵	halg	halggg
 𠲡	eeuame
 𢶷	iitlfete
-𤀚	oikepoxnlw
+𤀚	oikepoxnla
 𫑏	hlcsnati
 𤛇	tewh	tewhhh
 𧎜	qeanyn
@@ -28269,7 +28269,7 @@ encoder:
 开	si=	seiooo
 献	?t=	?stnnn
 园	zav=	zaavvv
-杀	xlw=	xnlwww
+杀	xla=	xnlaaa
 寻	iin=	i,innn
 邓	iec=	iecsss
 吓	est=	eesttt
@@ -30164,7 +30164,7 @@ encoder:
 ⽇	xre=	xdreee
 ⽈	xeb=	xdebbb
 ⽉	xoe=	xdoeee
-⽊	xla=	xdlaaa
+⽊	xdl=	xdlaaa
 ⽋	xer=	xderrr
 ⽌	xne=	xdneee
 ⽍	xhf=	xdhfff
@@ -30286,7 +30286,7 @@ encoder:
 𬛸	dsc=	dscaaa
 竒	uo?=	uo?iii
 𬙙	sbc=	ssbccc
-𣏂	xnl=	xnlwww
+𣏂	xlw=	xnlwww
 爯	iqi=	isqiii
 夰	us?=	ues???
 豙	wti=	witiii
@@ -30318,7 +30318,7 @@ encoder:
 按	iip	iipeua
 區	zes	zteesv
 機	lvv	lavovoyeae
-殺	xli	xnlwid
+殺	xli	xnlaid
 些	nas	neaaso
 網	vvw	vevrwn
 裝	bfv	brfnva
@@ -32247,7 +32247,7 @@ encoder:
 苧	kgt	kepegt
 嘭	e?x	ee?oxt
 尜	xux	xouexo
-鎩	fxl	faxnlwid
+鎩	fxl	faxnlaid
 閎	poi	poirzh
 閿	pib	poisbiie
 葩	krq	kerrqr
@@ -33581,7 +33581,7 @@ encoder:
 慹	wuh	w?uthe
 珸	fse	fisdee
 擗	iaw	iianeewi
-蔱	kxl	kexnlwid
+蔱	kxl	kexnlaid
 轤	bcd	battcedt
 硏	cyy	cpyhyh
 礌	coc	cpotce
@@ -33687,7 +33687,7 @@ encoder:
 臗	hha	hopetuhaam
 痏	bih	bwirho
 蝥	yiq	ysitqe
-摋	ixl	iixnlwid
+摋	ixl	iixnlaid
 蕡	kkq	kekoqa
 蕷	kzh	kezlhi
 掔	wii	wbieia
@@ -33886,7 +33886,7 @@ encoder:
 蜎	qee	qeeeho
 曊	ryq	reyuqa
 腜	heo	hoeola
-脎	hxl	hoxnlw
+脎	hxl	hoxnla
 雘	cji	cfjuie
 瓛	fft	fittfbtn
 搋	ixt	iixhtt
@@ -34030,7 +34030,7 @@ encoder:
 繀	vcj	vecija
 嫭	ut?	uatt?t
 犪	txh	texihinemrno
-閷	xlp	xnlwpoae
+閷	xlp	xnlapoae
 鐕	fer	faewewre
 鐋	for	faoirk
 誷	evw	eavrwn
@@ -35759,8 +35759,8 @@ encoder:
 傧	aio	aepegnio
 侬	azv	aezivi
 饽	dsm	dasazime
-弑	xlg	xnlwytge
-刹	xnl	xnlwfe
+弑	xlg	xnlaytge
+刹	xnl	xnlafe
 彻	bef	befofe
 馈	dai	daiuqa
 馄	dar	daream
@@ -35792,7 +35792,6 @@ encoder:
 镍	fhn	fahnla
 锦	fav	farrvn
 镌	fjm	fajamy
-铩	flw	faxnlw
 锋	fno	fanols
 镥	fqr	faqire
 钧	fiv	faivon
@@ -36537,7 +36536,7 @@ encoder:
 𩭵	mpc	mnxtpecq
 𬮶	pxv	poseioxrvn
 𠹯	ect	eectamca
-𪄅	xlj	xnlwidje
+𪄅	xlj	xnlaidje
 㖗	ecd	eecidu
 𫏚	nak	nnaekg
 𣔠	lkg	lakegn
@@ -36573,7 +36572,7 @@ encoder:
 𪴁	lw'	lannw'
 𦄌	vut	vecmut
 𠺮	eip	eereip
-𦝹	hpx	hopoxnlw
+𦝹	hpx	hopoxnla
 𫁜	pta	pctncpasas
 𢴗	ior	iioirh
 𥆀	hge	haoige
@@ -37215,7 +37214,7 @@ encoder:
 𪳌	lcw	lacawmga
 𥆡	hdu	haduee
 𬂆	pok	pxoeku
-𠺽	exl	eexnlwid
+𠺽	exl	eexnlaid
 𬃈	lxr	laxrit
 𢹧	idk	iidkwt
 𫕾	vrh	vrhhjo
@@ -38030,7 +38029,7 @@ encoder:
 𨦥	foq	faoiqo
 𡆈	ebj	eebmyije
 𢴘	itk	iitnks
-𪲽	xig	xnlwiign
+𪲽	xig	xnlaiign
 𦪦	bpi	bipsia
 𬐆	rrx	rrxanr
 𣺽	ovu	oivrud
@@ -38358,7 +38357,7 @@ encoder:
 𢶽	icd	iictisds
 柪	lvg	lavoga
 𨀾	nua	nnoiua
-𨭺	flh	falhwa
+𨭺	flw	falhwa
 𪚤	qwc	qhwnoecv
 𠑉	aon	aeolnadm
 𤘂	btu	bvtuhamaoo
@@ -38729,7 +38728,7 @@ encoder:
 𫦵	pgw	pegtwmga
 𠲡	eum	eeuame
 𢶷	itf	iitlfete
-𤀚	oxl	oikepoxnlw
+𤀚	oxl	oikepoxnla
 𫑏	hlt	hlcsnati
 𬗆	vmz	vemezo
 𤐜	rwt	raciwt
